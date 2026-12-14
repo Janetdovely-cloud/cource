@@ -217,7 +217,7 @@ export const classes = {
   {
    "name": "Python程式資料分析",
    "start": "2026/12/07",
-   "end": "2027/01/27",
+   "end": "2027/01/29",
    "slot": "夜間 一三五",
    "time": "18:40 ~ 21:40",
    "hours": "63",
