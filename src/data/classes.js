@@ -74,6 +74,15 @@ export const classes = {
    "branch": "線上直播"
   },
   {
+   "name": "AutoCAD室內製圖設計",
+   "start": "2027/02/23",
+   "end": "2027/05/27",
+   "slot": "夜間 二四",
+   "time": "18:40 ~ 21:40",
+   "hours": "81",
+   "branch": "中壢分校實體課"
+  },
+  {
    "name": "SketchUp Pro高效實戰 X 渲染設計",
    "start": "2027/03/09",
    "end": "2027/05/18",
