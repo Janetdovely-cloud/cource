@@ -159,7 +159,7 @@ export const classes = {
   {
    "name": "Linux自動化佈署與AWS雲端運算RHCE",
    "start": "2026/12/16",
-   "end": "2027/01/15",
+   "end": "2027/01/18",
    "slot": "夜間 一三五",
    "time": "18:40 ~ 21:40",
    "hours": "36",
