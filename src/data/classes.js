@@ -148,15 +148,6 @@ export const classes = {
    "branch": "線上直播"
   },
   {
-   "name": "Linux 伺服器維運-RHCSA",
-   "start": "2026/12/15",
-   "end": "2026/12/18",
-   "slot": "特定",
-   "time": "09:00 ~ 12:00, 13:00 ~ 16:00",
-   "hours": "19",
-   "branch": "線上直播"
-  },
-  {
    "name": "Linux自動化佈署與AWS雲端運算RHCE",
    "start": "2026/12/16",
    "end": "2027/01/18",
