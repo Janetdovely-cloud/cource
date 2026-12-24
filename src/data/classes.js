@@ -902,15 +902,6 @@ export const classes = {
    "branch": "線上直播"
   },
   {
-   "name": "Java Web企業網站開發",
-   "start": "2027/01/10",
-   "end": "2027/03/28",
-   "slot": "週日全天",
-   "time": "09:10 ~ 12:10, 13:10 ~ 16:10",
-   "hours": "60",
-   "branch": "線上直播"
-  },
-  {
    "name": "HTML5前端語法應用",
    "start": "2027/01/14",
    "end": "2027/01/26",
@@ -918,6 +909,15 @@ export const classes = {
    "time": "18:40 ~ 21:40",
    "hours": "12",
    "branch": "中壢分校實體課"
+  },
+  {
+   "name": "Java Web企業網站開發",
+   "start": "2027/02/21",
+   "end": "2027/05/23",
+   "slot": "週日全天",
+   "time": "09:10 ~ 12:10, 13:10 ~ 16:10",
+   "hours": "60",
+   "branch": "線上直播"
   },
   {
    "name": "Frontend前端開發",
@@ -1151,6 +1151,15 @@ export const classes = {
    "time": "09:00 ~ 12:00, 13:00 ~ 18:00",
    "hours": "40",
    "branch": "站前分校實體課"
+  },
+  {
+   "name": "CompTIA Security+",
+   "start": "2027/03/02",
+   "end": "2027/04/15",
+   "slot": "夜間 二四",
+   "time": "18:40 ~ 21:40",
+   "hours": "42",
+   "branch": "線上直播"
   },
   {
    "name": "CISSP",
