@@ -76,10 +76,10 @@ export const classes = {
   {
    "name": "AutoCAD室內製圖設計",
    "start": "2027/02/23",
-   "end": "2027/05/27",
+   "end": "2027/04/13",
    "slot": "夜間 二四",
    "time": "18:40 ~ 21:40",
-   "hours": "81",
+   "hours": "42",
    "branch": "中壢分校實體課"
   },
   {
@@ -108,6 +108,15 @@ export const classes = {
    "time": "09:10 ~ 12:10, 13:10 ~ 16:10",
    "hours": "81",
    "branch": "線上直播"
+  },
+  {
+   "name": "SketchUp Pro渲染應用",
+   "start": "2027/05/04",
+   "end": "2027/07/08",
+   "slot": "夜間 二四",
+   "time": "18:40 ~ 21:40",
+   "hours": "60",
+   "branch": "中壢分校實體課"
   },
   {
    "name": "Revit BIM建築設計",
@@ -410,6 +419,15 @@ export const classes = {
    "slot": "夜間 一三",
    "time": "18:40 ~ 21:40",
    "hours": "15",
+   "branch": "線上直播"
+  },
+  {
+   "name": "Python爬蟲程式與資料視覺化開發",
+   "start": "2027/04/15",
+   "end": "2027/07/15",
+   "slot": "夜間 二四",
+   "time": "18:40 ~ 21:40",
+   "hours": "60",
    "branch": "線上直播"
   },
   {
